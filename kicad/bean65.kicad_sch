@@ -8895,6 +8895,12 @@
 		(uuid "9825b237-40e2-475b-940b-4b6d49ddbce8")
 	)
 	(junction
+		(at 44.45 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a149815f-a4de-4040-854c-d1b4f51518af")
+	)
+	(junction
 		(at 128.27 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -10162,6 +10168,16 @@
 		)
 		(uuid "19b7a9c4-947b-4474-a0cc-15230dbc4625")
 	)
+	(wire
+		(pts
+			(xy 44.45 139.7) (xy 44.45 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a2faccb-7167-4375-a613-fa65e4ff3b10")
+	)
 	(bus
 		(pts
 			(xy 228.6 57.15) (xy 228.6 62.23)
@@ -10331,6 +10347,16 @@
 			(type default)
 		)
 		(uuid "26e14fe7-b449-4d52-9c5b-a2278093f451")
+	)
+	(wire
+		(pts
+			(xy 39.37 142.24) (xy 44.45 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26ea4ae7-35ca-4590-aeef-5fe5007df3c1")
 	)
 	(wire
 		(pts
@@ -12861,6 +12887,16 @@
 			(justify left bottom)
 		)
 		(uuid "0f10ef02-a76b-4021-85f3-2aa6a9eaf58a")
+	)
+	(label "GND"
+		(at 39.37 142.24 0)
+		(effects
+			(font
+				(size 1.0668 1.0668)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fcb6d33-9033-4754-bf4e-170274f9080f")
 	)
 	(label "A2"
 		(at 100.33 62.23 0)
@@ -18297,6 +18333,86 @@
 			(project "bean65"
 				(path "/e94fb5a8-0d0a-497c-930d-9dbc4f5c8cfd"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 49.53 139.7 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee38b02e-d110-45d9-96d8-927aeb1f5d8f")
+		(property "Reference" "J15"
+			(at 43.942 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0668 1.0668)
+				)
+			)
+		)
+		(property "Value" "Anchor Ground"
+			(at 42.418 135.636 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0668 1.0668)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 49.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0668 1.0668)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0668 1.0668)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 49.53 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0668 1.0668)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77322f18-ff9a-4a7c-8d19-977dbdf669a3")
+		)
+		(pin "2"
+			(uuid "c67fdd8e-77df-444e-8da8-474e4092e411")
+		)
+		(instances
+			(project "bean65"
+				(path "/e94fb5a8-0d0a-497c-930d-9dbc4f5c8cfd"
+					(reference "J15")
 					(unit 1)
 				)
 			)
