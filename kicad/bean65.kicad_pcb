@@ -6164,7 +6164,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), copy of KiCad Connector_Generic:Conn_02x07_Odd_Even, also accepting painfuldiodes 2x07 footprints such as the IDC clearance header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6175,7 +6175,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property ki_fp_filters "Connector*:*_2x??_* painfuldiodes:*_2x07_*")
 		(path "/829bcb43-ef70-4c2b-9e24-7aeb909312cc")
 		(sheetname "/")
 		(sheetfile "bean65.kicad_sch")
@@ -7815,7 +7815,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connector, double row, 02x07, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), copy of KiCad Connector_Generic:Conn_02x07_Odd_Even, also accepting painfuldiodes 2x07 footprints such as the IDC clearance header"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7826,7 +7826,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property ki_fp_filters "Connector*:*_2x??_* painfuldiodes:*_2x07_*")
 		(path "/894dccaa-16a2-4346-8292-e1acd446e645")
 		(sheetname "/")
 		(sheetfile "bean65.kicad_sch")
@@ -8319,7 +8319,7 @@
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm* SO14*")
-		(path "/a49e38a5-9e4a-49f5-95a3-aa99b4e2ab44")
+		(path "/e5f87cca-b5c5-42c8-a134-0f7d41ad86e3")
 		(sheetname "/")
 		(sheetfile "bean65.kicad_sch")
 		(units
