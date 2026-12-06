@@ -31968,6 +31968,29 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "A"
+		(at 159.8168 131.2164 0)
+		(layer "F.SilkS" knockout)
+		(uuid "73d61579-19db-49aa-9346-ca31f78a5005")
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PainfulDiodes\nBean65"
+		(at 144.0688 129.1844 0)
+		(layer "F.SilkS")
+		(uuid "21540964-6e26-4df7-8e2c-3e0cbd403d1e")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.1875)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "13\nGND"
 		(locked yes)
 		(at 58.8518 101.727 0)
