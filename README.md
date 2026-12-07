@@ -10,6 +10,16 @@ See also: [PainfulDiodes Blog: Bean65](https://painfuldiodes.wordpress.com/categ
 - 16k RAM
 - W65C22N VIA
 
+## Status
+
+- [x] Research and design
+- [x] Breadboarding - CPU, ROM and BeanPort, with an Arduino Mega as clock and bus monitor; RAM and VIA not yet breadboarded
+- [x] Prototype PCB layout
+- [ ] Prototype PCB fabrication and assembly
+- [ ] PCB prototype testing
+
+The schematic and PCB layout in `kicad/` haven't been built or tested yet - treat them as an untested first revision.
+
 ## CPU Bus
 
 The CPU bus touches only ROM, RAM and the VIA, decoded with a single 74HCT00 based on Garth Wilson's [simple ROM/RAM/VIA design](https://wilsonminesco.com/6502primer/potpourri.html): RAM at 0000-3FFF, the VIA at 4000-7FFF and ROM at 8000-FFFF.
