@@ -4,6 +4,8 @@
 
 See also: [PainfulDiodes Blog: Bean65](https://painfuldiodes.wordpress.com/category/bean65/)
 
+*Thank you to those helpful folks at [PCBWay](https://pcbway.com) who sponsored this build and provided the PCBs*
+
 - W65C02S CPU
 - 2MHz clock
 - 32k ROM
@@ -15,10 +17,14 @@ See also: [PainfulDiodes Blog: Bean65](https://painfuldiodes.wordpress.com/categ
 - [x] Research and design
 - [x] Breadboarding - CPU, ROM and BeanPort, with an Arduino Mega as clock and bus monitor; RAM and VIA not yet breadboarded
 - [x] Prototype PCB layout
-- [ ] Prototype PCB fabrication and assembly
-- [ ] PCB prototype testing
+- [x] Prototype PCB fabrication and assembly
+- [ ] PCB prototype testing - in progress
 
-The schematic and PCB layout in `kicad/` haven't been built or tested yet - treat them as an untested first revision.
+The revision A PCB is assembled and being tested.
+
+### Known issues
+
+- The silkscreen labels for the ground anchors (J14, J15) are on the back of the board, as their footprints are placed on the back
 
 ## CPU Bus
 
@@ -43,6 +49,8 @@ These also map economically onto BeanBoard's Z80-style bus: the strobe provides 
 ## BeanPort
 
 The [BeanPort](https://github.com/PainfulDiodes/BeanPort) USB interface was designed so it can plug directly into Bean65's VIA connectors.
+
+BeanPort can also power Bean65 from its USB connection, through a jumper on BeanPort, so Bean65 and BeanPort need only a single cable. Remove that jumper whenever Bean65 has another supply, such as BeanBoard's, or that supply would feed back into the host's USB port.
 
 ## Multi-mode
 
