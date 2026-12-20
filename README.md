@@ -1,16 +1,18 @@
 # Bean65
 
+![Bean65 revision A PCB, assembled](./images/bean65_pcb.jpg)
+
 6502 homebrew computer that can take advantage of [BeanBoard](https://github.com/PainfulDiodes/BeanBoard) and [BeanBoardSPI](https://github.com/PainfulDiodes/BeanBoardSPI) peripherals which were originally designed for the Z80 [BeanZee](https://github.com/PainfulDiodes/BeanZee).
-
-See also: [PainfulDiodes Blog: Bean65](https://painfuldiodes.wordpress.com/category/bean65/)
-
-*Thank you to those helpful folks at [PCBWay](https://pcbway.com) who sponsored this build and provided the PCBs*
 
 - W65C02S CPU
 - 2MHz clock
 - 32k ROM
 - 16k RAM
 - W65C22N VIA
+
+See also: [PainfulDiodes Blog: Bean65](https://painfuldiodes.wordpress.com/category/bean65/)
+
+*Thank you to those helpful folks at [PCBWay](https://pcbway.com) who sponsored this build and provided the PCBs*
 
 ## Status
 
@@ -65,6 +67,16 @@ When both BeanPort and BeanBoard are connected, the jumper is removed and BeanBo
 BeanBoardSPI can piggyback on BeanBoard and provide storage and replace the character LCD with a TFT display.
 
 ![BeanDeck: BeanPort on Bean65, and a TFT display and flash storage on BeanBoardSPI, both stacked on one BeanBoard](./images/beandeck.drawio.svg)
+
+## PCB
+
+The revision A board, bare:
+
+![Bean65 revision A PCB, bare](./images/bean65_pcb_bare.jpg)
+
+With BeanPort plugged into the VIA Interface headers:
+
+![BeanPort plugged into Bean65](./images/bean65_beanport.jpg)
 
 ## Schematic
 
