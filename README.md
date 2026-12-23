@@ -108,7 +108,7 @@ Bean65 with BeanPort, on BeanBoard:
 
 ![Bean65 and BeanPort stacked on BeanBoard, close up](./images/bean65_beanboard_stack.jpg)
 
-With BeanBoardSPI, planned:
+The full architecture, with BeanBoardSPI. The hardware is all built, but the firmware to drive it all is still to come:
 
 ![BeanDeck: BeanPort on Bean65, and a TFT display and flash storage on BeanBoardSPI, both stacked on one BeanBoard](./images/beandeck.drawio.svg)
 
