@@ -40,30 +40,30 @@ The slow bus currently serves two peripherals: BeanPort, which plugs into the VI
 
 ## VIA Interface
 
-The VIA's ports are brought out on two VIA Interface headers, J3 (port A) and J4 (port B): 2x7 pin headers at 0.1" pitch, in [Garth Wilson's VIA connector format](https://wilsonminesco.com/6502primer/potpourri.html#BAS_CPU), so a device can plug straight in, as BeanPort does, or connect by a 14-way IDC ribbon cable:
+The VIA's ports are brought out on two VIA Interface headers, VIA-A and VIA-B: 2x7 pin headers at 0.1" pitch, in [Garth Wilson's VIA connector format](https://wilsonminesco.com/6502primer/potpourri.html#BAS_CPU), so a device can plug straight in, as BeanPort does, or connect by a 14-way IDC ribbon cable:
 
-| Pin  | J3 (VIA-A) | J4 (VIA-B) |
-|------|------------|------------|
-| 1    | +5V        | +5V        |
-| 2    | GND        | GND        |
-| 3-10 | PA0-PA7    | PB0-PB7    |
-| 11   | CA1        | CB1        |
-| 12   | CA2        | CB2        |
-| 13   | GND        | GND        |
-| 14   | +5V        | +5V        |
+| Pin  | VIA-A   | VIA-B   |
+|------|---------|---------|
+| 1    | +5V     | +5V     |
+| 2    | GND     | GND     |
+| 3-10 | PA0-PA7 | PB0-PB7 |
+| 11   | CA1     | CB1     |
+| 12   | CA2     | CB2     |
+| 13   | GND     | GND     |
+| 14   | +5V     | +5V     |
 
 - Pins are numbered odd/even, in IDC ribbon wire order
-- Power is at both ends, so a connector plugged in rotated 180° can't swap +5V and GND. The headers aren't shrouded, so a ribbon cable can still go on offset by a row
-- J4 pin 7, in PB4's place, is BeanPort's enable, set by a jumper (see BeanPort)
+- Power is at both ends, so a connector plugged in rotated 180° can't swap +5V and GND
+- PB4 is patched using a jumper - see BeanPort
 
 ## BeanPort
 
 [BeanPort](https://github.com/PainfulDiodes/BeanPort) is a Raspberry Pi Pico-based USB interface, designed to plug directly into Bean65's VIA Interface headers.
 
-BeanPort's enable (`BPEN#`, J4 pin 7) is set by the BeanPort EN jumper, J13:
+BeanPort's enable (`BPEN#`) takes PB4's place on the VIA-B header, and is set by the BeanPort EN jumper:
 
 - Pins 1-2 fitted: STB# enables BeanPort, which is then the only device on the slow bus
-- Removed, with BeanBoard: BeanBoard decodes A1-A3 and returns BeanPort's enable through J13's centre pin, as on BeanZee, so BeanPort and BeanBoard share the slow bus
+- Removed, with BeanBoard: BeanBoard decodes A1-A3 and returns BeanPort's enable through the jumper's centre pin, as on BeanZee, so BeanPort and BeanBoard share the slow bus
 
 BeanPort can also power Bean65 from its USB connection, through a jumper on BeanPort, so Bean65 and BeanPort need only a single cable. Remove that jumper whenever Bean65 has another supply, such as BeanBoard's, or that supply would feed back into the host's USB port.
 
@@ -86,14 +86,14 @@ How the VIA's lines are used by the slow bus, BeanPort and BeanBoard:
 | PB6   | -        | future use | -         |
 | PB7   | CLK2     | future use | CLK       |
 
-Port A carries data and port B the control lines. Software sets the address and R/W# with STB# high, pulls STB# low to make the access, then raises it again.
+Port A carries data, in both directions, and port B the control lines, as outputs only. Software sets the address and R/W# with STB# high, pulls STB# low to make the access, then raises it again.
 
 - BeanPort uses A0 to select its STATUS or DATA register
-- STB# reaches BeanPort's EN# through the J13 jumper, or through BeanBoard's decode (see BeanPort)
-- On BeanPort, A1-A3, PB6 and PB7 reach the Pico through a one-way level shifter, so they can only carry signals from Bean65 to BeanPort
+- STB# reaches BeanPort's EN# through the BeanPort EN jumper, or through BeanBoard's decode (see BeanPort)
+- On BeanPort, A1-A3, PB6 and PB7 reach the Pico through a level shifter
 - BeanBoard decodes A1-A3 to select a device
 - BeanBoard's CLK is either the CPU clock or PB7, selected by a jumper
-- All of port B also appears on BeanBoard's address connector, as A0-A7, so PB4-PB7 can be reached through BeanBoard; BeanBoard doesn't use A4-A7
+- All of port B also appears on BeanBoard's address connector, as A0-A7, so PB4-PB7 are accessible through BeanBoard's bus connector; BeanBoard doesn't use A4-A7
 
 ## Configurations
 
@@ -113,10 +113,6 @@ The revision A board, bare:
 With BeanPort plugged into the VIA Interface headers:
 
 ![BeanPort plugged into Bean65](./images/bean65_beanport.jpg)
-
-KiCad 3D render:
-
-![Bean65 PCB, KiCad 3D render](kicad/bean65.png)
 
 ## Schematic
 
