@@ -15,7 +15,7 @@
 ## Status
 
 - [x] Research and design
-- [x] Breadboarding (see Breadboard Prototype)
+- [x] Breadboarding - the prototype is on the [`v1-breadboard`](https://github.com/PainfulDiodes/Bean65/tree/v1-breadboard) branch
 - [x] Prototype PCB layout
 - [x] Prototype PCB fabrication and assembly
 - [ ] PCB prototype testing - in progress
@@ -102,6 +102,14 @@ Port A carries data, in both directions, and port B the control lines, as output
 - **With BeanPort and BeanBoard:** USB, keyboard and a character LCD, sharing the slow bus
 - **With BeanBoardSPI on BeanBoard:** a TFT display replaces the character LCD, and flash storage is added
 
+Bean65 with BeanPort, on BeanBoard:
+
+![Bean65 with BeanPort, plugged into BeanBoard with its keyboard and character LCD](./images/bean65_beanboard.jpg)
+
+![Bean65 and BeanPort stacked on BeanBoard, close up](./images/bean65_beanboard_stack.jpg)
+
+With BeanBoardSPI, planned:
+
 ![BeanDeck: BeanPort on Bean65, and a TFT display and flash storage on BeanBoardSPI, both stacked on one BeanBoard](./images/beandeck.drawio.svg)
 
 ## PCB
@@ -119,16 +127,6 @@ With BeanPort plugged into the VIA Interface headers:
 ![Bean65 schematic](./images/bean65_schematic.png)
 
 [kicad/bean65.pdf](kicad/bean65.pdf)
-
-## Breadboard Prototype
-
-A prototype (without RAM or VIA) has an Arduino Mega generating the clock and monitoring the bus, an 8k AT28C64B ROM, and BeanPort directly on the CPU bus:
-
-![Bean65 breadboard with the EEPROM, BeanPort Pico and Arduino Mega](./images/bean65_breadboard.jpg)
-
-![Bean65 breadboard schematic](./images/bean65_breadboard_schematic.png)
-
-[kicad_breadboard/bean65.pdf](kicad_breadboard/bean65.pdf)
 
 ## Links
 
